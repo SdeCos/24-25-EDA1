@@ -5,7 +5,7 @@ public class ClientApp {
     FileManager manager = new FileManager("ejemplo.txt");
     int activeLine[] = { 1 };
     System.out.println("=== CREACIÓN DE ARCHIVO ===");
-    String contenidoInicial = "Bienvenidos al editor EDLIN\n" +
+    String initialContent = "Bienvenidos al editor EDLIN\n" +
         "Utilice el menu inferior para editar el texto\n" +
         "------\n" +
         "[L] permite definir la linea activa\n" +
@@ -16,8 +16,8 @@ public class ClientApp {
         "[Y] copiar\n" +
         "[U] deshacer\n" +
         "[W] guardar\n";
-    boolean creado = manager.createFile(contenidoInicial);
-    if (creado) {
+    boolean created = manager.createFile(initialContent);
+    if (created) {
       System.out.println("Archivo creado con éxito");
     } else {
       System.out.println("Error al crear el archivo");
