@@ -16,7 +16,7 @@ public class FileManager {
 
   public void undo() {
     if (previousState != null) {
-      createFile(previousState); // Restaurar el contenido previo
+      createFile(previousState);
       System.out.println("Se deshizo el último cambio.");
     } else {
       System.err.println("No hay cambios para deshacer.");
